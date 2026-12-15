@@ -9,3 +9,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Server runtime data
+/server/photos/
+__pycache__/
+.pytest_cache/
+.venv/
